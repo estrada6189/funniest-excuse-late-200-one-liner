@@ -8,7 +8,7 @@ One line: the funniest excuse for being late — a specific, surprising culprit,
 
 > A goose claimed the pavement, and I am not the kind of man who argues with a goose.
 
-**Character count:** 84 / 200
+**Character count:** 83 / 200
 
 ## Gate
 
